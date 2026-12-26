@@ -1,12 +1,3 @@
-"""
-Weather API: live forecast plus your own ML prediction.
-
-Install:  pip install fastapi uvicorn requests pandas numpy scikit-learn
-Run:      uvicorn weather_api:app --reload
-Docs:     http://127.0.0.1:8000/docs
-
-Data: Open-Meteo (no API key needed for non-commercial use).
-"""
 from datetime import date, timedelta
 from functools import lru_cache
 
